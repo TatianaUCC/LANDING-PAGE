@@ -1,0 +1,207 @@
+.ways-why-wrapper {
+  padding: 28px 0 36px;
+}
+
+.section-title {
+  font-family: var(--font-heading);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--black);
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+/* 2 columnas: izq fija 420px, der el resto */
+.ways-main-grid {
+  display: grid;
+  grid-template-columns: 650px 1fr;
+  gap: 50px;
+  align-items: start;
+}
+
+/* ══ COLUMNA IZQUIERDA ══ */
+.ways-left-col {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* pizza cuadrada grande con bordes redondeados */
+.ways-pizza {
+  width: 600px;
+  height: 600px;
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.ways-pizza-inner {
+  position: absolute;
+  inset: 0;
+  background: url('https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700&q=90') center/cover no-repeat;
+}
+
+/* badge circular centrado */
+.ways-pizza-badge {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  background: rgba(0,0,0,0.88);
+  border: 2.5px solid #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  z-index: 2;
+  gap: 2px;
+}
+
+.ways-pizza-badge span {
+  font-family: var(--font-heading);
+  font-size: 15px;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 1.5px;
+  line-height: 1.1;
+}
+
+.ways-pizza-badge small {
+  font-family: var(--font-heading);
+  font-size: 9px;
+  color: #ccc;
+  letter-spacing: 1px;
+}
+
+/* social text bajo la pizza */
+.social-block { padding: 0 4px; }
+
+.social-handle {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 5px;
+  font-style: italic;
+}
+
+.social-block h3 {
+  font-family: var(--font-heading);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.15;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+  color: var(--black);
+}
+
+.social-block p {
+  font-size: 11px;
+  color: var(--gray-text);
+  line-height: 1.6;
+  max-width: 260px;
+}
+
+/* ══ COLUMNA DERECHA ══ */
+.ways-right-col {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding-top: 4px;
+}
+
+/* 2 cards negras iguales */
+.ways-cards-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.ways-card {
+  background: #1c1c1c;
+  border-radius: 18px;
+  padding: 150px 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  color: #fff;
+}
+
+.ways-card-icon {
+  width: 46px;
+  height: 46px;
+  background: var(--orange);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ways-card-icon svg {
+  width: 26px;
+  height: 26px;
+  fill: #fff;
+}
+
+.ways-card h3 {
+  font-family: var(--font-heading);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.15;
+  text-transform: uppercase;
+}
+
+.ways-card p {
+  font-size: 10.5px;
+  color: #aaa;
+  line-height: 1.6;
+  flex: 1;
+}
+
+.btn-outline-orange-sm {
+  display: inline-block;
+  border: 2px solid var(--orange);
+  color: var(--orange);
+  font-family: var(--font-heading);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 9px 14px;
+  border-radius: 22px;
+  text-align: center;
+  letter-spacing: 0.3px;
+}
+
+/* ══ WHY CHOOSE US ══ */
+.why-block h3 {
+  font-family: var(--font-heading);
+  font-size: 20px;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+  color: var(--black);
+}
+
+/* grid 3 columnas x 2 filas */
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 150px);
+  gap: 6px;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.why-img {
+  background-size: cover;
+  background-position: center;
+}
+
+.why-img:nth-child(1) { background-image: url('https://images.unsplash.com/photo-1513104890138-7c749659a591?w=300&q=80'); }
+.why-img:nth-child(2) { background-image: url('https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=300&q=80'); }
+.why-img:nth-child(3) { background-image: url('https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=300&q=80'); }
+.why-img:nth-child(4) { background-image: url('https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=300&q=80'); }
+.why-img:nth-child(5) { background-image: url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=300&q=80'); }
+.why-img:nth-child(6) { background-image: url('https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?w=300&q=80'); }

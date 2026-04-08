@@ -1,0 +1,11 @@
+:root {
+  --orange: #E8821A;
+  --orange-hover: #d07010;
+  --black: #1a1a1a;
+  --cream: #F2EDE4;
+  --white: #ffffff;
+  --gray-text: #666666;
+  --light-gray: #f9f6f0;
+  --font-heading: 'Oswald', sans-serif;
+  --font-body: 'Open Sans', sans-serif;
+}

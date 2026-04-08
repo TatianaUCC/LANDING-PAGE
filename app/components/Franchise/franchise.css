@@ -1,0 +1,70 @@
+.franchise-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 24px 16px;
+  background: var(--white);
+  border-top: 1px solid #e0dbd0;
+}
+
+.franchise-left {
+  flex: 1;
+}
+
+.franchise-left h3 {
+  font-family: var(--font-heading);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-transform: uppercase;
+  margin-bottom: 7px;
+}
+
+.franchise-left p {
+  font-size: 10px;
+  color: var(--gray-text);
+  line-height: 1.55;
+  margin-bottom: 12px;
+}
+
+.franchise-img-wrap {
+  width: 155px;
+  height: 100px;
+  border-radius: 10px;
+  overflow: hidden;
+  flex-shrink: 0;
+  background: linear-gradient(160deg,#c8722a,#2a1000);
+  position: relative;
+}
+
+.franchise-img-wrap-inner {
+  position: absolute;
+  inset: 0;
+  background: url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=400&q=80') center/cover no-repeat;
+  opacity: 0.75;
+}
+
+.franchise-right {
+  flex: 1;
+  padding-left: 8px;
+}
+
+.franchise-right h3 {
+  font-family: var(--font-heading);
+  font-size: 15px;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.request-btns {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.request-btns .btn-orange {
+  font-size: 10px;
+  padding: 7px 14px;
+}

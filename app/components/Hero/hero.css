@@ -1,0 +1,49 @@
+.hero {
+  margin: 14px 0 0;
+  border-radius: 18px;
+  overflow: hidden;
+  position: relative;
+  height: 380px;
+  background: #2a1a0a;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background: url('https://images.unsplash.com/photo-1513104890138-7c749659a591?w=1000&q=85') center center / cover no-repeat;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 0 0 32px 30px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  max-width: 52%;
+}
+
+.hero-text-block {
+  background: rgba(10, 6, 2, 0.80);
+  padding: 16px 20px 12px;
+  border-radius: 6px;
+  margin-bottom: 18px;
+  display: inline-block;
+}
+
+.hero-text-block h1 {
+  font-family: var(--font-heading);
+  font-size: 32px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.05;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.hero-text-block p {
+  font-size: 11px;
+  color: #bbb;
+  line-height: 1.5;
+}
